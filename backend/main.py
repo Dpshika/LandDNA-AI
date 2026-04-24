@@ -14,10 +14,10 @@ app = FastAPI(
     version="1.0.0"
 )
 
-# Allow React frontend to connect
+# CORS — allow both local and Vercel frontend
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173", "http://localhost:3000"],
+    allow_origins=["*"],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
@@ -33,10 +33,9 @@ app.include_router(risk.router)
 def load_csv_to_db():
     db = SessionLocal()
 
-    # Check if data already loaded
     existing = db.query(models.LandRecord).first()
     if existing:
-        print("Data already loaded in database.")
+        print("Data already loaded.")
         db.close()
         return
 
@@ -45,37 +44,40 @@ def load_csv_to_db():
     base = os.path.dirname(__file__)
     data_path = os.path.join(base, "data")
 
-    # Load land records
-    land_df = pd.read_csv(os.path.join(data_path, "land_records.csv"))
-    for _, row in land_df.iterrows():
-        record = models.LandRecord(
-            survey_no=int(row["survey_no"]),
-            village=str(row["village"]),
-            district=str(row["district"]) if "district" in row and pd.notna(row["district"]) else None,
-            owner=str(row["owner"]),
-            ownership_changes=int(row["ownership_changes"]),
-            latitude=float(row["latitude"]),
-            longitude=float(row["longitude"])
-        )
-        db.add(record)
+    try:
+        land_df = pd.read_csv(os.path.join(data_path, "land_records.csv"))
+        for _, row in land_df.iterrows():
+            record = models.LandRecord(
+                survey_no=int(row["survey_no"]),
+                village=str(row["village"]),
+                district=str(row["district"]) if "district" in row and pd.notna(row["district"]) else None,
+                owner=str(row["owner"]),
+                ownership_changes=int(row["ownership_changes"]),
+                latitude=float(row["latitude"]),
+                longitude=float(row["longitude"])
+            )
+            db.add(record)
 
-    # Load case records
-    case_df = pd.read_csv(os.path.join(data_path, "case_records.csv"))
-    for _, row in case_df.iterrows():
-        record = models.CaseRecord(
-            survey_no=int(row["survey_no"]),
-            case_id=str(row["case_id"]),
-            case_type=str(row["case_type"]) if "case_type" in row and pd.notna(row["case_type"]) else None,
-            status=str(row["status"]),
-            severity=str(row["severity"])
-        )
-        db.add(record)
+        case_df = pd.read_csv(os.path.join(data_path, "case_records.csv"))
+        for _, row in case_df.iterrows():
+            record = models.CaseRecord(
+                survey_no=int(row["survey_no"]),
+                case_id=str(row["case_id"]),
+                case_type=str(row["case_type"]) if "case_type" in row and pd.notna(row["case_type"]) else None,
+                status=str(row["status"]),
+                severity=str(row["severity"])
+            )
+            db.add(record)
 
-    db.commit()
-    db.close()
-    print(f"Loaded {len(land_df)} land records and {len(case_df)} case records.")
+        db.commit()
+        print(f"Loaded {len(land_df)} land records and {len(case_df)} case records.")
 
-# Load data on startup
+    except Exception as e:
+        print(f"Error loading data: {e}")
+
+    finally:
+        db.close()
+
 load_csv_to_db()
 
 @app.get("/")
