@@ -1,0 +1,1628 @@
+survey_no,case_id,case_type,status,severity
+1002,C0001,Boundary Dispute,Active,High
+1002,C0002,Ownership Dispute,Active,Medium
+1002,C0003,Illegal Registration,Active,High
+1004,C0004,Civil Dispute,Active,High
+1004,C0005,Inheritance Dispute,Active,Low
+1004,C0006,Partition Dispute,Active,Low
+1005,C0007,Encroachment,Active,Medium
+1005,C0008,Illegal Registration,Active,Medium
+1006,C0009,Illegal Registration,Closed,Low
+1007,C0010,Property Conflict,Closed,High
+1007,C0011,Property Conflict,Closed,Low
+1008,C0012,Inheritance Dispute,Closed,Low
+1009,C0013,Property Conflict,Closed,High
+1010,C0014,Illegal Registration,Active,Low
+1010,C0015,Illegal Registration,Closed,Medium
+1011,C0016,Ownership Dispute,Active,High
+1011,C0017,Civil Dispute,Active,High
+1013,C0018,Illegal Registration,Closed,High
+1015,C0019,Land Grabbing,Active,Medium
+1017,C0020,Civil Dispute,Closed,High
+1017,C0021,Civil Dispute,Closed,Medium
+1017,C0022,Boundary Dispute,Active,Medium
+1017,C0023,Encroachment,Active,High
+1018,C0024,Boundary Dispute,Active,High
+1018,C0025,Illegal Registration,Closed,High
+1018,C0026,Ownership Dispute,Closed,Low
+1018,C0027,Boundary Dispute,Active,Medium
+1019,C0028,Partition Dispute,Closed,High
+1020,C0029,Illegal Registration,Closed,Medium
+1021,C0030,Partition Dispute,Active,High
+1024,C0031,Property Conflict,Active,Medium
+1024,C0032,Inheritance Dispute,Closed,Medium
+1024,C0033,Inheritance Dispute,Active,High
+1024,C0034,Civil Dispute,Active,High
+1025,C0035,Partition Dispute,Closed,Medium
+1026,C0036,Ownership Dispute,Active,Medium
+1031,C0037,Illegal Registration,Closed,Medium
+1031,C0038,Partition Dispute,Closed,High
+1032,C0039,Encroachment,Active,High
+1032,C0040,Illegal Registration,Closed,High
+1032,C0041,Illegal Registration,Active,High
+1032,C0042,Boundary Dispute,Closed,Medium
+1035,C0043,Property Conflict,Closed,High
+1035,C0044,Land Grabbing,Closed,High
+1037,C0045,Encroachment,Closed,High
+1039,C0046,Partition Dispute,Active,Medium
+1039,C0047,Boundary Dispute,Closed,Medium
+1040,C0048,Ownership Dispute,Active,Low
+1044,C0049,Ownership Dispute,Closed,Low
+1045,C0050,Land Grabbing,Active,High
+1047,C0051,Boundary Dispute,Active,High
+1047,C0052,Partition Dispute,Active,Medium
+1047,C0053,Encroachment,Active,High
+1047,C0054,Boundary Dispute,Closed,High
+1048,C0055,Ownership Dispute,Active,Medium
+1048,C0056,Civil Dispute,Active,High
+1048,C0057,Encroachment,Active,High
+1048,C0058,Civil Dispute,Closed,Low
+1050,C0059,Encroachment,Active,Low
+1050,C0060,Civil Dispute,Active,Low
+1052,C0061,Partition Dispute,Active,Low
+1053,C0062,Land Grabbing,Active,High
+1053,C0063,Land Grabbing,Active,High
+1055,C0064,Illegal Registration,Active,Medium
+1057,C0065,Ownership Dispute,Closed,Low
+1057,C0066,Land Grabbing,Closed,Medium
+1058,C0067,Land Grabbing,Closed,Medium
+1060,C0068,Boundary Dispute,Closed,Medium
+1061,C0069,Ownership Dispute,Active,High
+1061,C0070,Property Conflict,Active,High
+1062,C0071,Encroachment,Closed,High
+1062,C0072,Partition Dispute,Closed,Medium
+1064,C0073,Property Conflict,Closed,High
+1064,C0074,Land Grabbing,Active,High
+1064,C0075,Boundary Dispute,Active,Medium
+1064,C0076,Inheritance Dispute,Active,Low
+1065,C0077,Boundary Dispute,Active,Low
+1066,C0078,Civil Dispute,Closed,Low
+1067,C0079,Encroachment,Closed,High
+1067,C0080,Encroachment,Active,Low
+1070,C0081,Ownership Dispute,Active,High
+1070,C0082,Civil Dispute,Active,High
+1070,C0083,Encroachment,Active,Low
+1070,C0084,Land Grabbing,Closed,Low
+1072,C0085,Civil Dispute,Active,High
+1072,C0086,Illegal Registration,Active,High
+1074,C0087,Illegal Registration,Active,Medium
+1076,C0088,Ownership Dispute,Active,Medium
+1076,C0089,Land Grabbing,Active,Low
+1076,C0090,Illegal Registration,Active,High
+1077,C0091,Land Grabbing,Closed,Low
+1079,C0092,Partition Dispute,Active,High
+1079,C0093,Illegal Registration,Closed,High
+1081,C0094,Illegal Registration,Active,High
+1082,C0095,Boundary Dispute,Active,Low
+1082,C0096,Partition Dispute,Active,Medium
+1084,C0097,Property Conflict,Active,Medium
+1084,C0098,Land Grabbing,Closed,Medium
+1085,C0099,Boundary Dispute,Closed,Medium
+1085,C0100,Civil Dispute,Closed,Medium
+1086,C0101,Inheritance Dispute,Closed,Medium
+1087,C0102,Ownership Dispute,Active,Medium
+1087,C0103,Inheritance Dispute,Active,High
+1087,C0104,Partition Dispute,Active,Medium
+1090,C0105,Ownership Dispute,Active,Medium
+1090,C0106,Partition Dispute,Active,Medium
+1090,C0107,Land Grabbing,Active,High
+1093,C0108,Illegal Registration,Active,Low
+1093,C0109,Property Conflict,Closed,High
+1095,C0110,Partition Dispute,Closed,Medium
+1097,C0111,Illegal Registration,Closed,Medium
+1098,C0112,Boundary Dispute,Active,High
+1101,C0113,Land Grabbing,Closed,High
+1101,C0114,Inheritance Dispute,Active,High
+1101,C0115,Partition Dispute,Active,High
+1101,C0116,Property Conflict,Active,High
+1104,C0117,Partition Dispute,Closed,Medium
+1105,C0118,Illegal Registration,Active,High
+1105,C0119,Illegal Registration,Active,High
+1106,C0120,Inheritance Dispute,Closed,Medium
+1106,C0121,Illegal Registration,Closed,High
+1107,C0122,Partition Dispute,Active,Medium
+1107,C0123,Civil Dispute,Active,High
+1107,C0124,Property Conflict,Active,High
+1109,C0125,Encroachment,Closed,High
+1110,C0126,Boundary Dispute,Active,High
+1112,C0127,Encroachment,Active,High
+1112,C0128,Partition Dispute,Closed,Medium
+1112,C0129,Illegal Registration,Active,High
+1113,C0130,Encroachment,Closed,Medium
+1113,C0131,Land Grabbing,Closed,Medium
+1113,C0132,Property Conflict,Closed,High
+1116,C0133,Illegal Registration,Active,High
+1116,C0134,Boundary Dispute,Closed,High
+1120,C0135,Inheritance Dispute,Active,High
+1120,C0136,Illegal Registration,Active,High
+1120,C0137,Inheritance Dispute,Active,High
+1121,C0138,Encroachment,Active,High
+1121,C0139,Inheritance Dispute,Closed,Medium
+1125,C0140,Partition Dispute,Closed,Low
+1126,C0141,Property Conflict,Closed,Medium
+1126,C0142,Property Conflict,Closed,Medium
+1126,C0143,Property Conflict,Closed,High
+1126,C0144,Boundary Dispute,Active,High
+1127,C0145,Partition Dispute,Active,High
+1127,C0146,Property Conflict,Closed,Medium
+1128,C0147,Property Conflict,Active,Medium
+1128,C0148,Illegal Registration,Closed,High
+1131,C0149,Land Grabbing,Active,High
+1131,C0150,Illegal Registration,Active,High
+1131,C0151,Land Grabbing,Active,Medium
+1131,C0152,Boundary Dispute,Closed,High
+1133,C0153,Inheritance Dispute,Closed,Medium
+1134,C0154,Land Grabbing,Closed,High
+1135,C0155,Property Conflict,Active,High
+1135,C0156,Land Grabbing,Active,High
+1139,C0157,Inheritance Dispute,Active,Medium
+1139,C0158,Inheritance Dispute,Closed,Medium
+1140,C0159,Encroachment,Active,High
+1140,C0160,Inheritance Dispute,Active,High
+1140,C0161,Illegal Registration,Active,High
+1143,C0162,Encroachment,Closed,Low
+1144,C0163,Boundary Dispute,Closed,Medium
+1145,C0164,Illegal Registration,Active,Low
+1145,C0165,Land Grabbing,Closed,Low
+1146,C0166,Inheritance Dispute,Active,High
+1146,C0167,Land Grabbing,Active,High
+1148,C0168,Ownership Dispute,Closed,Medium
+1148,C0169,Property Conflict,Closed,Low
+1149,C0170,Inheritance Dispute,Closed,High
+1149,C0171,Property Conflict,Active,High
+1149,C0172,Civil Dispute,Active,High
+1149,C0173,Inheritance Dispute,Active,Low
+1150,C0174,Land Grabbing,Active,Medium
+1151,C0175,Encroachment,Active,High
+1151,C0176,Encroachment,Active,High
+1155,C0177,Land Grabbing,Active,High
+1155,C0178,Encroachment,Active,High
+1155,C0179,Inheritance Dispute,Active,High
+1156,C0180,Partition Dispute,Active,High
+1156,C0181,Partition Dispute,Active,Low
+1156,C0182,Land Grabbing,Active,High
+1159,C0183,Inheritance Dispute,Active,Low
+1162,C0184,Encroachment,Active,Low
+1163,C0185,Property Conflict,Active,Low
+1163,C0186,Civil Dispute,Active,Medium
+1163,C0187,Ownership Dispute,Active,High
+1164,C0188,Land Grabbing,Active,Medium
+1164,C0189,Civil Dispute,Active,Low
+1165,C0190,Land Grabbing,Active,Medium
+1166,C0191,Encroachment,Closed,High
+1167,C0192,Ownership Dispute,Active,High
+1167,C0193,Illegal Registration,Active,Low
+1168,C0194,Land Grabbing,Active,Medium
+1169,C0195,Partition Dispute,Closed,Medium
+1171,C0196,Illegal Registration,Active,Medium
+1171,C0197,Encroachment,Active,Low
+1171,C0198,Partition Dispute,Active,Low
+1171,C0199,Land Grabbing,Active,Medium
+1172,C0200,Ownership Dispute,Active,Medium
+1172,C0201,Inheritance Dispute,Active,High
+1172,C0202,Inheritance Dispute,Active,Low
+1172,C0203,Inheritance Dispute,Active,High
+1175,C0204,Land Grabbing,Active,Low
+1175,C0205,Boundary Dispute,Closed,Medium
+1177,C0206,Inheritance Dispute,Closed,Medium
+1177,C0207,Civil Dispute,Closed,Medium
+1179,C0208,Civil Dispute,Active,Medium
+1180,C0209,Property Conflict,Active,Medium
+1181,C0210,Land Grabbing,Active,High
+1181,C0211,Ownership Dispute,Active,High
+1181,C0212,Civil Dispute,Closed,Medium
+1187,C0213,Illegal Registration,Active,High
+1187,C0214,Civil Dispute,Closed,Medium
+1187,C0215,Boundary Dispute,Active,Medium
+1188,C0216,Property Conflict,Closed,High
+1189,C0217,Property Conflict,Active,High
+1191,C0218,Ownership Dispute,Active,Medium
+1191,C0219,Property Conflict,Active,High
+1191,C0220,Land Grabbing,Active,High
+1192,C0221,Inheritance Dispute,Active,High
+1193,C0222,Land Grabbing,Closed,High
+1195,C0223,Partition Dispute,Closed,Low
+1197,C0224,Land Grabbing,Closed,Medium
+1197,C0225,Partition Dispute,Active,Low
+1197,C0226,Illegal Registration,Active,High
+1198,C0227,Inheritance Dispute,Closed,Medium
+1199,C0228,Property Conflict,Active,High
+1204,C0229,Inheritance Dispute,Active,Medium
+1205,C0230,Encroachment,Active,Medium
+1205,C0231,Partition Dispute,Closed,Low
+1205,C0232,Encroachment,Active,Medium
+1207,C0233,Land Grabbing,Active,High
+1207,C0234,Partition Dispute,Active,High
+1207,C0235,Land Grabbing,Active,High
+1209,C0236,Inheritance Dispute,Active,Medium
+1209,C0237,Property Conflict,Active,Medium
+1209,C0238,Partition Dispute,Active,Medium
+1209,C0239,Illegal Registration,Active,High
+1210,C0240,Civil Dispute,Active,High
+1210,C0241,Boundary Dispute,Active,High
+1210,C0242,Civil Dispute,Active,High
+1212,C0243,Ownership Dispute,Closed,High
+1212,C0244,Partition Dispute,Closed,High
+1213,C0245,Boundary Dispute,Active,Medium
+1215,C0246,Ownership Dispute,Closed,High
+1216,C0247,Land Grabbing,Active,High
+1216,C0248,Property Conflict,Active,High
+1217,C0249,Inheritance Dispute,Closed,Medium
+1217,C0250,Civil Dispute,Active,High
+1218,C0251,Ownership Dispute,Active,High
+1218,C0252,Civil Dispute,Active,Medium
+1218,C0253,Civil Dispute,Closed,Medium
+1218,C0254,Illegal Registration,Closed,High
+1219,C0255,Encroachment,Active,High
+1220,C0256,Civil Dispute,Active,Medium
+1226,C0257,Boundary Dispute,Active,High
+1226,C0258,Property Conflict,Closed,High
+1227,C0259,Property Conflict,Active,Medium
+1228,C0260,Civil Dispute,Active,Medium
+1229,C0261,Ownership Dispute,Closed,High
+1231,C0262,Encroachment,Closed,Medium
+1231,C0263,Property Conflict,Active,High
+1231,C0264,Property Conflict,Closed,Medium
+1232,C0265,Civil Dispute,Closed,High
+1233,C0266,Property Conflict,Closed,Low
+1234,C0267,Civil Dispute,Active,Low
+1235,C0268,Civil Dispute,Active,High
+1235,C0269,Illegal Registration,Active,High
+1235,C0270,Illegal Registration,Active,Medium
+1238,C0271,Illegal Registration,Active,Medium
+1239,C0272,Civil Dispute,Closed,High
+1239,C0273,Boundary Dispute,Active,High
+1242,C0274,Land Grabbing,Active,Medium
+1242,C0275,Illegal Registration,Active,High
+1242,C0276,Land Grabbing,Active,Medium
+1242,C0277,Civil Dispute,Active,Medium
+1243,C0278,Encroachment,Active,High
+1243,C0279,Land Grabbing,Active,Medium
+1247,C0280,Land Grabbing,Active,High
+1249,C0281,Illegal Registration,Closed,Low
+1250,C0282,Boundary Dispute,Closed,Medium
+1250,C0283,Partition Dispute,Closed,High
+1250,C0284,Encroachment,Active,Low
+1251,C0285,Ownership Dispute,Closed,Medium
+1254,C0286,Boundary Dispute,Closed,High
+1254,C0287,Boundary Dispute,Closed,Medium
+1254,C0288,Partition Dispute,Active,High
+1255,C0289,Illegal Registration,Closed,Medium
+1256,C0290,Encroachment,Active,Low
+1259,C0291,Encroachment,Active,High
+1259,C0292,Boundary Dispute,Active,High
+1264,C0293,Land Grabbing,Active,Medium
+1265,C0294,Land Grabbing,Closed,High
+1265,C0295,Property Conflict,Active,Medium
+1265,C0296,Partition Dispute,Active,High
+1267,C0297,Illegal Registration,Closed,Low
+1268,C0298,Land Grabbing,Active,High
+1269,C0299,Encroachment,Active,High
+1269,C0300,Boundary Dispute,Active,High
+1270,C0301,Inheritance Dispute,Closed,Medium
+1270,C0302,Boundary Dispute,Active,High
+1273,C0303,Partition Dispute,Closed,Low
+1273,C0304,Partition Dispute,Active,High
+1275,C0305,Inheritance Dispute,Active,Medium
+1277,C0306,Inheritance Dispute,Active,Low
+1278,C0307,Ownership Dispute,Closed,Medium
+1279,C0308,Civil Dispute,Closed,Low
+1281,C0309,Boundary Dispute,Active,High
+1281,C0310,Land Grabbing,Active,Low
+1281,C0311,Inheritance Dispute,Closed,Medium
+1283,C0312,Boundary Dispute,Active,Medium
+1283,C0313,Encroachment,Closed,Medium
+1287,C0314,Land Grabbing,Active,High
+1287,C0315,Property Conflict,Active,High
+1287,C0316,Inheritance Dispute,Active,High
+1287,C0317,Ownership Dispute,Active,Medium
+1288,C0318,Civil Dispute,Active,High
+1288,C0319,Encroachment,Active,High
+1289,C0320,Ownership Dispute,Closed,Medium
+1291,C0321,Inheritance Dispute,Active,Low
+1291,C0322,Ownership Dispute,Closed,High
+1294,C0323,Civil Dispute,Closed,Low
+1294,C0324,Land Grabbing,Active,Medium
+1294,C0325,Boundary Dispute,Closed,High
+1297,C0326,Partition Dispute,Closed,Low
+1298,C0327,Illegal Registration,Active,Medium
+1298,C0328,Boundary Dispute,Closed,Medium
+1298,C0329,Civil Dispute,Active,Medium
+1299,C0330,Civil Dispute,Active,High
+1300,C0331,Boundary Dispute,Closed,Medium
+1301,C0332,Inheritance Dispute,Active,High
+1301,C0333,Civil Dispute,Active,High
+1301,C0334,Encroachment,Closed,High
+1303,C0335,Illegal Registration,Closed,Medium
+1303,C0336,Illegal Registration,Closed,High
+1305,C0337,Partition Dispute,Active,High
+1306,C0338,Inheritance Dispute,Active,Medium
+1308,C0339,Boundary Dispute,Active,High
+1308,C0340,Ownership Dispute,Active,Low
+1308,C0341,Inheritance Dispute,Active,High
+1308,C0342,Inheritance Dispute,Active,High
+1311,C0343,Land Grabbing,Active,Low
+1311,C0344,Property Conflict,Active,High
+1311,C0345,Boundary Dispute,Active,Low
+1313,C0346,Partition Dispute,Active,Medium
+1315,C0347,Partition Dispute,Active,High
+1321,C0348,Partition Dispute,Closed,Low
+1322,C0349,Ownership Dispute,Active,Medium
+1323,C0350,Ownership Dispute,Closed,High
+1325,C0351,Land Grabbing,Closed,Medium
+1326,C0352,Land Grabbing,Closed,Medium
+1327,C0353,Civil Dispute,Active,Medium
+1329,C0354,Ownership Dispute,Active,Low
+1329,C0355,Boundary Dispute,Closed,High
+1330,C0356,Property Conflict,Active,Medium
+1330,C0357,Property Conflict,Closed,High
+1330,C0358,Illegal Registration,Active,Medium
+1331,C0359,Partition Dispute,Active,Medium
+1334,C0360,Illegal Registration,Closed,Medium
+1335,C0361,Property Conflict,Active,High
+1335,C0362,Partition Dispute,Closed,High
+1336,C0363,Boundary Dispute,Active,High
+1337,C0364,Ownership Dispute,Active,Medium
+1338,C0365,Property Conflict,Active,High
+1338,C0366,Illegal Registration,Active,High
+1338,C0367,Civil Dispute,Active,Medium
+1338,C0368,Encroachment,Active,High
+1340,C0369,Partition Dispute,Closed,High
+1340,C0370,Inheritance Dispute,Active,Medium
+1341,C0371,Illegal Registration,Closed,Low
+1341,C0372,Civil Dispute,Closed,Medium
+1345,C0373,Civil Dispute,Closed,High
+1346,C0374,Boundary Dispute,Closed,High
+1347,C0375,Property Conflict,Active,Low
+1348,C0376,Land Grabbing,Closed,High
+1350,C0377,Boundary Dispute,Closed,High
+1350,C0378,Illegal Registration,Active,Low
+1350,C0379,Boundary Dispute,Closed,High
+1352,C0380,Civil Dispute,Active,Medium
+1354,C0381,Encroachment,Active,Medium
+1354,C0382,Illegal Registration,Active,Medium
+1354,C0383,Property Conflict,Active,High
+1355,C0384,Land Grabbing,Closed,Low
+1356,C0385,Illegal Registration,Active,High
+1357,C0386,Encroachment,Closed,Medium
+1357,C0387,Encroachment,Active,Medium
+1358,C0388,Civil Dispute,Closed,High
+1358,C0389,Illegal Registration,Closed,Low
+1359,C0390,Civil Dispute,Closed,Low
+1360,C0391,Ownership Dispute,Active,Medium
+1362,C0392,Land Grabbing,Active,High
+1365,C0393,Partition Dispute,Active,High
+1365,C0394,Ownership Dispute,Active,High
+1367,C0395,Illegal Registration,Active,Medium
+1367,C0396,Civil Dispute,Closed,High
+1368,C0397,Boundary Dispute,Closed,High
+1369,C0398,Boundary Dispute,Closed,Medium
+1369,C0399,Boundary Dispute,Closed,Medium
+1370,C0400,Partition Dispute,Active,High
+1371,C0401,Boundary Dispute,Active,Medium
+1371,C0402,Boundary Dispute,Active,Low
+1374,C0403,Inheritance Dispute,Closed,Medium
+1375,C0404,Boundary Dispute,Active,High
+1375,C0405,Boundary Dispute,Active,High
+1377,C0406,Partition Dispute,Closed,Medium
+1379,C0407,Partition Dispute,Active,High
+1379,C0408,Illegal Registration,Active,Medium
+1379,C0409,Partition Dispute,Closed,Low
+1382,C0410,Inheritance Dispute,Closed,Low
+1382,C0411,Ownership Dispute,Active,Low
+1386,C0412,Partition Dispute,Active,High
+1388,C0413,Encroachment,Active,Low
+1388,C0414,Illegal Registration,Closed,Low
+1389,C0415,Property Conflict,Active,Medium
+1389,C0416,Property Conflict,Active,High
+1391,C0417,Ownership Dispute,Active,Medium
+1392,C0418,Partition Dispute,Closed,High
+1392,C0419,Civil Dispute,Closed,Medium
+1393,C0420,Boundary Dispute,Closed,Medium
+1395,C0421,Civil Dispute,Active,Medium
+1395,C0422,Ownership Dispute,Active,Medium
+1395,C0423,Land Grabbing,Active,Low
+1396,C0424,Land Grabbing,Active,Low
+1396,C0425,Illegal Registration,Active,Medium
+1398,C0426,Boundary Dispute,Closed,High
+1398,C0427,Illegal Registration,Closed,High
+1399,C0428,Illegal Registration,Active,Low
+1400,C0429,Property Conflict,Closed,Medium
+1402,C0430,Ownership Dispute,Closed,Low
+1404,C0431,Land Grabbing,Active,High
+1404,C0432,Property Conflict,Closed,High
+1404,C0433,Illegal Registration,Closed,High
+1404,C0434,Land Grabbing,Active,Medium
+1406,C0435,Inheritance Dispute,Active,High
+1406,C0436,Boundary Dispute,Closed,High
+1409,C0437,Illegal Registration,Closed,High
+1409,C0438,Property Conflict,Active,Low
+1410,C0439,Illegal Registration,Active,Medium
+1410,C0440,Civil Dispute,Active,High
+1411,C0441,Property Conflict,Closed,Low
+1412,C0442,Civil Dispute,Active,Low
+1412,C0443,Civil Dispute,Active,High
+1414,C0444,Partition Dispute,Closed,High
+1414,C0445,Illegal Registration,Active,High
+1416,C0446,Boundary Dispute,Active,High
+1416,C0447,Illegal Registration,Closed,Medium
+1416,C0448,Encroachment,Active,Low
+1417,C0449,Illegal Registration,Active,Low
+1418,C0450,Property Conflict,Closed,High
+1418,C0451,Boundary Dispute,Closed,High
+1418,C0452,Partition Dispute,Active,Medium
+1418,C0453,Civil Dispute,Active,Medium
+1419,C0454,Civil Dispute,Closed,Low
+1419,C0455,Encroachment,Closed,Low
+1419,C0456,Partition Dispute,Closed,High
+1420,C0457,Illegal Registration,Active,High
+1420,C0458,Partition Dispute,Closed,Low
+1420,C0459,Property Conflict,Closed,Medium
+1421,C0460,Land Grabbing,Active,High
+1421,C0461,Inheritance Dispute,Closed,Low
+1425,C0462,Partition Dispute,Closed,Low
+1429,C0463,Property Conflict,Active,High
+1429,C0464,Civil Dispute,Active,Low
+1431,C0465,Boundary Dispute,Closed,Low
+1431,C0466,Property Conflict,Closed,Low
+1432,C0467,Partition Dispute,Closed,Medium
+1432,C0468,Boundary Dispute,Active,Medium
+1433,C0469,Encroachment,Closed,Low
+1433,C0470,Illegal Registration,Closed,Low
+1434,C0471,Illegal Registration,Closed,Low
+1435,C0472,Property Conflict,Active,High
+1438,C0473,Encroachment,Active,Low
+1442,C0474,Boundary Dispute,Active,High
+1442,C0475,Encroachment,Closed,Low
+1443,C0476,Land Grabbing,Closed,Low
+1443,C0477,Boundary Dispute,Active,Medium
+1446,C0478,Ownership Dispute,Active,Low
+1446,C0479,Partition Dispute,Closed,Medium
+1446,C0480,Civil Dispute,Active,High
+1447,C0481,Property Conflict,Active,Low
+1447,C0482,Partition Dispute,Active,Medium
+1447,C0483,Ownership Dispute,Active,High
+1448,C0484,Encroachment,Active,Low
+1448,C0485,Boundary Dispute,Active,Medium
+1448,C0486,Land Grabbing,Active,High
+1448,C0487,Ownership Dispute,Closed,Medium
+1449,C0488,Civil Dispute,Active,Medium
+1449,C0489,Partition Dispute,Active,High
+1449,C0490,Illegal Registration,Closed,Medium
+1449,C0491,Ownership Dispute,Active,Medium
+1450,C0492,Illegal Registration,Active,Medium
+1450,C0493,Civil Dispute,Active,High
+1451,C0494,Land Grabbing,Closed,Medium
+1451,C0495,Partition Dispute,Closed,Medium
+1451,C0496,Boundary Dispute,Active,High
+1452,C0497,Encroachment,Active,Medium
+1453,C0498,Land Grabbing,Active,Medium
+1453,C0499,Land Grabbing,Active,Low
+1454,C0500,Land Grabbing,Active,Low
+1454,C0501,Inheritance Dispute,Closed,High
+1454,C0502,Land Grabbing,Active,High
+1454,C0503,Civil Dispute,Active,High
+1456,C0504,Land Grabbing,Active,Medium
+1457,C0505,Property Conflict,Active,Medium
+1457,C0506,Illegal Registration,Closed,Medium
+1457,C0507,Encroachment,Active,Medium
+1461,C0508,Partition Dispute,Closed,High
+1461,C0509,Land Grabbing,Active,Medium
+1461,C0510,Illegal Registration,Active,Low
+1464,C0511,Inheritance Dispute,Active,Medium
+1466,C0512,Inheritance Dispute,Active,Medium
+1467,C0513,Inheritance Dispute,Active,High
+1467,C0514,Property Conflict,Closed,Medium
+1469,C0515,Land Grabbing,Active,High
+1469,C0516,Encroachment,Active,High
+1471,C0517,Inheritance Dispute,Active,High
+1471,C0518,Property Conflict,Active,Medium
+1472,C0519,Inheritance Dispute,Active,High
+1472,C0520,Civil Dispute,Active,Low
+1472,C0521,Inheritance Dispute,Active,High
+1472,C0522,Inheritance Dispute,Closed,High
+1474,C0523,Encroachment,Closed,Low
+1476,C0524,Civil Dispute,Closed,Low
+1477,C0525,Boundary Dispute,Active,High
+1478,C0526,Encroachment,Closed,High
+1478,C0527,Illegal Registration,Active,Medium
+1478,C0528,Illegal Registration,Active,High
+1479,C0529,Ownership Dispute,Active,Medium
+1480,C0530,Boundary Dispute,Closed,High
+1482,C0531,Boundary Dispute,Closed,Medium
+1483,C0532,Inheritance Dispute,Active,Medium
+1483,C0533,Land Grabbing,Active,High
+1485,C0534,Boundary Dispute,Closed,Low
+1486,C0535,Inheritance Dispute,Active,High
+1486,C0536,Property Conflict,Active,High
+1488,C0537,Boundary Dispute,Active,Medium
+1488,C0538,Boundary Dispute,Active,High
+1488,C0539,Property Conflict,Active,High
+1490,C0540,Partition Dispute,Active,Low
+1496,C0541,Illegal Registration,Active,High
+1496,C0542,Inheritance Dispute,Active,Medium
+1497,C0543,Land Grabbing,Closed,High
+1497,C0544,Land Grabbing,Active,Medium
+1497,C0545,Ownership Dispute,Active,High
+1499,C0546,Boundary Dispute,Closed,Medium
+1499,C0547,Partition Dispute,Active,High
+1499,C0548,Partition Dispute,Active,Low
+1499,C0549,Illegal Registration,Active,High
+1500,C0550,Boundary Dispute,Active,Low
+1500,C0551,Ownership Dispute,Active,Medium
+1505,C0552,Civil Dispute,Closed,Medium
+1506,C0553,Civil Dispute,Active,Low
+1506,C0554,Inheritance Dispute,Closed,High
+1507,C0555,Inheritance Dispute,Active,Medium
+1507,C0556,Boundary Dispute,Closed,Medium
+1508,C0557,Inheritance Dispute,Closed,Medium
+1508,C0558,Inheritance Dispute,Closed,High
+1508,C0559,Partition Dispute,Closed,High
+1509,C0560,Inheritance Dispute,Closed,Low
+1509,C0561,Encroachment,Closed,High
+1509,C0562,Civil Dispute,Closed,Medium
+1514,C0563,Property Conflict,Active,Medium
+1514,C0564,Ownership Dispute,Active,Medium
+1515,C0565,Boundary Dispute,Active,High
+1515,C0566,Inheritance Dispute,Closed,Low
+1516,C0567,Partition Dispute,Active,Medium
+1520,C0568,Land Grabbing,Active,High
+1521,C0569,Boundary Dispute,Active,High
+1522,C0570,Property Conflict,Active,High
+1522,C0571,Ownership Dispute,Closed,High
+1523,C0572,Illegal Registration,Active,High
+1523,C0573,Ownership Dispute,Closed,High
+1526,C0574,Illegal Registration,Active,Medium
+1526,C0575,Boundary Dispute,Active,Low
+1526,C0576,Land Grabbing,Active,High
+1527,C0577,Land Grabbing,Closed,Low
+1528,C0578,Ownership Dispute,Closed,Low
+1528,C0579,Partition Dispute,Active,High
+1529,C0580,Illegal Registration,Closed,Medium
+1531,C0581,Property Conflict,Closed,High
+1531,C0582,Land Grabbing,Closed,Medium
+1531,C0583,Boundary Dispute,Active,High
+1531,C0584,Illegal Registration,Active,Medium
+1532,C0585,Ownership Dispute,Closed,Medium
+1532,C0586,Illegal Registration,Active,High
+1533,C0587,Boundary Dispute,Active,High
+1537,C0588,Partition Dispute,Closed,Medium
+1538,C0589,Inheritance Dispute,Closed,Medium
+1539,C0590,Land Grabbing,Active,Medium
+1539,C0591,Civil Dispute,Active,High
+1539,C0592,Land Grabbing,Active,High
+1541,C0593,Illegal Registration,Active,High
+1544,C0594,Civil Dispute,Active,Medium
+1544,C0595,Ownership Dispute,Closed,Low
+1546,C0596,Boundary Dispute,Closed,Medium
+1547,C0597,Civil Dispute,Active,High
+1550,C0598,Illegal Registration,Active,Medium
+1552,C0599,Property Conflict,Active,High
+1552,C0600,Land Grabbing,Active,Medium
+1552,C0601,Encroachment,Active,Medium
+1554,C0602,Ownership Dispute,Closed,High
+1556,C0603,Property Conflict,Closed,High
+1556,C0604,Boundary Dispute,Active,Low
+1556,C0605,Property Conflict,Active,High
+1560,C0606,Land Grabbing,Closed,High
+1560,C0607,Inheritance Dispute,Active,High
+1561,C0608,Inheritance Dispute,Closed,Medium
+1561,C0609,Partition Dispute,Closed,Medium
+1564,C0610,Inheritance Dispute,Active,High
+1565,C0611,Land Grabbing,Active,High
+1565,C0612,Civil Dispute,Active,Low
+1566,C0613,Illegal Registration,Active,Medium
+1566,C0614,Inheritance Dispute,Active,High
+1567,C0615,Illegal Registration,Active,Medium
+1567,C0616,Ownership Dispute,Closed,Medium
+1568,C0617,Civil Dispute,Active,High
+1569,C0618,Inheritance Dispute,Closed,Medium
+1569,C0619,Ownership Dispute,Active,Low
+1571,C0620,Boundary Dispute,Active,High
+1573,C0621,Land Grabbing,Closed,High
+1573,C0622,Boundary Dispute,Active,Medium
+1573,C0623,Property Conflict,Closed,High
+1574,C0624,Encroachment,Active,Medium
+1574,C0625,Inheritance Dispute,Active,Low
+1577,C0626,Civil Dispute,Active,Low
+1577,C0627,Ownership Dispute,Closed,High
+1579,C0628,Property Conflict,Active,Low
+1579,C0629,Ownership Dispute,Closed,Medium
+1580,C0630,Partition Dispute,Active,High
+1580,C0631,Illegal Registration,Active,High
+1580,C0632,Illegal Registration,Active,High
+1581,C0633,Land Grabbing,Closed,High
+1581,C0634,Land Grabbing,Active,Medium
+1581,C0635,Land Grabbing,Active,High
+1582,C0636,Land Grabbing,Active,Medium
+1583,C0637,Land Grabbing,Closed,High
+1586,C0638,Inheritance Dispute,Closed,High
+1586,C0639,Civil Dispute,Active,Medium
+1587,C0640,Civil Dispute,Active,High
+1587,C0641,Civil Dispute,Closed,Medium
+1587,C0642,Ownership Dispute,Active,Medium
+1589,C0643,Property Conflict,Active,Low
+1589,C0644,Property Conflict,Active,Low
+1598,C0645,Civil Dispute,Active,High
+1598,C0646,Inheritance Dispute,Active,High
+1599,C0647,Boundary Dispute,Active,High
+1599,C0648,Land Grabbing,Active,High
+1599,C0649,Illegal Registration,Active,High
+1600,C0650,Partition Dispute,Closed,Low
+1600,C0651,Property Conflict,Active,High
+1601,C0652,Encroachment,Active,High
+1603,C0653,Land Grabbing,Closed,Medium
+1603,C0654,Land Grabbing,Active,High
+1603,C0655,Ownership Dispute,Active,High
+1604,C0656,Ownership Dispute,Active,Low
+1604,C0657,Ownership Dispute,Closed,Medium
+1605,C0658,Civil Dispute,Closed,High
+1606,C0659,Land Grabbing,Closed,Medium
+1606,C0660,Partition Dispute,Active,Medium
+1607,C0661,Ownership Dispute,Active,High
+1607,C0662,Land Grabbing,Active,High
+1607,C0663,Encroachment,Active,High
+1607,C0664,Illegal Registration,Active,High
+1608,C0665,Boundary Dispute,Closed,High
+1610,C0666,Inheritance Dispute,Active,Medium
+1611,C0667,Illegal Registration,Active,Medium
+1612,C0668,Boundary Dispute,Closed,Low
+1612,C0669,Civil Dispute,Closed,High
+1614,C0670,Land Grabbing,Closed,Medium
+1615,C0671,Land Grabbing,Active,High
+1615,C0672,Inheritance Dispute,Active,High
+1615,C0673,Boundary Dispute,Closed,Low
+1617,C0674,Land Grabbing,Closed,High
+1620,C0675,Property Conflict,Active,Medium
+1620,C0676,Land Grabbing,Active,Medium
+1625,C0677,Land Grabbing,Closed,High
+1625,C0678,Inheritance Dispute,Active,High
+1626,C0679,Encroachment,Active,Medium
+1627,C0680,Property Conflict,Active,High
+1627,C0681,Civil Dispute,Active,Medium
+1627,C0682,Land Grabbing,Active,High
+1628,C0683,Partition Dispute,Closed,Medium
+1628,C0684,Inheritance Dispute,Active,Medium
+1631,C0685,Illegal Registration,Active,High
+1631,C0686,Boundary Dispute,Closed,High
+1632,C0687,Inheritance Dispute,Active,High
+1633,C0688,Partition Dispute,Active,Medium
+1634,C0689,Land Grabbing,Closed,Low
+1637,C0690,Encroachment,Active,High
+1639,C0691,Inheritance Dispute,Active,High
+1643,C0692,Civil Dispute,Active,High
+1643,C0693,Civil Dispute,Active,High
+1644,C0694,Encroachment,Closed,High
+1647,C0695,Inheritance Dispute,Closed,Low
+1647,C0696,Encroachment,Active,Low
+1648,C0697,Illegal Registration,Active,High
+1648,C0698,Inheritance Dispute,Closed,High
+1648,C0699,Illegal Registration,Closed,High
+1648,C0700,Civil Dispute,Active,Medium
+1652,C0701,Boundary Dispute,Active,Medium
+1652,C0702,Land Grabbing,Closed,Medium
+1652,C0703,Inheritance Dispute,Closed,High
+1652,C0704,Land Grabbing,Closed,High
+1653,C0705,Illegal Registration,Active,Low
+1655,C0706,Property Conflict,Closed,High
+1656,C0707,Property Conflict,Closed,Low
+1656,C0708,Ownership Dispute,Closed,High
+1657,C0709,Property Conflict,Closed,Medium
+1658,C0710,Ownership Dispute,Active,High
+1660,C0711,Land Grabbing,Active,High
+1663,C0712,Partition Dispute,Closed,Low
+1664,C0713,Partition Dispute,Active,High
+1666,C0714,Land Grabbing,Active,Low
+1666,C0715,Encroachment,Active,Medium
+1669,C0716,Civil Dispute,Active,Low
+1670,C0717,Boundary Dispute,Closed,Medium
+1671,C0718,Property Conflict,Active,High
+1671,C0719,Illegal Registration,Active,High
+1672,C0720,Property Conflict,Active,Low
+1675,C0721,Land Grabbing,Closed,High
+1675,C0722,Illegal Registration,Active,Low
+1675,C0723,Encroachment,Closed,High
+1676,C0724,Boundary Dispute,Active,Medium
+1676,C0725,Ownership Dispute,Active,High
+1678,C0726,Boundary Dispute,Closed,High
+1678,C0727,Illegal Registration,Active,High
+1680,C0728,Boundary Dispute,Closed,Low
+1681,C0729,Illegal Registration,Closed,Low
+1681,C0730,Property Conflict,Active,Medium
+1683,C0731,Partition Dispute,Active,Low
+1684,C0732,Ownership Dispute,Closed,Low
+1684,C0733,Illegal Registration,Active,High
+1685,C0734,Encroachment,Closed,High
+1686,C0735,Land Grabbing,Active,Medium
+1686,C0736,Illegal Registration,Closed,Medium
+1687,C0737,Boundary Dispute,Closed,Low
+1689,C0738,Encroachment,Closed,High
+1691,C0739,Encroachment,Closed,Medium
+1693,C0740,Civil Dispute,Active,High
+1693,C0741,Land Grabbing,Closed,Low
+1693,C0742,Property Conflict,Active,Medium
+1693,C0743,Boundary Dispute,Active,Medium
+1695,C0744,Encroachment,Active,High
+1695,C0745,Civil Dispute,Active,High
+1695,C0746,Ownership Dispute,Active,High
+1696,C0747,Partition Dispute,Closed,Low
+1697,C0748,Encroachment,Closed,Medium
+1698,C0749,Encroachment,Active,Low
+1701,C0750,Inheritance Dispute,Active,High
+1704,C0751,Property Conflict,Closed,Low
+1705,C0752,Civil Dispute,Closed,High
+1705,C0753,Partition Dispute,Closed,Medium
+1705,C0754,Inheritance Dispute,Closed,Medium
+1706,C0755,Civil Dispute,Active,High
+1706,C0756,Boundary Dispute,Active,Medium
+1707,C0757,Boundary Dispute,Active,High
+1708,C0758,Partition Dispute,Closed,Medium
+1708,C0759,Illegal Registration,Active,Low
+1709,C0760,Ownership Dispute,Active,High
+1709,C0761,Ownership Dispute,Active,Medium
+1710,C0762,Boundary Dispute,Closed,Medium
+1712,C0763,Encroachment,Active,High
+1712,C0764,Encroachment,Closed,Medium
+1714,C0765,Illegal Registration,Closed,High
+1714,C0766,Civil Dispute,Active,Medium
+1714,C0767,Land Grabbing,Closed,High
+1715,C0768,Illegal Registration,Active,Medium
+1715,C0769,Illegal Registration,Closed,High
+1715,C0770,Land Grabbing,Active,Medium
+1715,C0771,Illegal Registration,Active,Medium
+1716,C0772,Inheritance Dispute,Closed,High
+1716,C0773,Property Conflict,Active,High
+1716,C0774,Land Grabbing,Active,Medium
+1719,C0775,Land Grabbing,Active,High
+1719,C0776,Encroachment,Closed,Medium
+1719,C0777,Boundary Dispute,Active,Medium
+1719,C0778,Boundary Dispute,Active,High
+1720,C0779,Ownership Dispute,Closed,Medium
+1721,C0780,Civil Dispute,Active,Low
+1721,C0781,Property Conflict,Closed,Medium
+1723,C0782,Ownership Dispute,Active,High
+1723,C0783,Partition Dispute,Closed,High
+1723,C0784,Boundary Dispute,Closed,Low
+1723,C0785,Civil Dispute,Active,High
+1726,C0786,Encroachment,Active,Medium
+1726,C0787,Land Grabbing,Closed,Medium
+1727,C0788,Civil Dispute,Active,High
+1727,C0789,Encroachment,Active,High
+1728,C0790,Land Grabbing,Active,High
+1729,C0791,Civil Dispute,Active,High
+1731,C0792,Encroachment,Closed,High
+1731,C0793,Encroachment,Active,High
+1731,C0794,Land Grabbing,Active,High
+1734,C0795,Ownership Dispute,Active,Medium
+1734,C0796,Illegal Registration,Active,Low
+1735,C0797,Land Grabbing,Active,High
+1735,C0798,Ownership Dispute,Active,Medium
+1736,C0799,Ownership Dispute,Active,Medium
+1736,C0800,Partition Dispute,Active,High
+1736,C0801,Ownership Dispute,Active,High
+1736,C0802,Illegal Registration,Closed,Medium
+1737,C0803,Property Conflict,Closed,Medium
+1738,C0804,Ownership Dispute,Closed,Low
+1739,C0805,Inheritance Dispute,Active,Low
+1739,C0806,Land Grabbing,Active,High
+1740,C0807,Boundary Dispute,Active,High
+1740,C0808,Encroachment,Active,Medium
+1740,C0809,Civil Dispute,Active,High
+1740,C0810,Encroachment,Active,High
+1741,C0811,Boundary Dispute,Active,High
+1741,C0812,Boundary Dispute,Active,High
+1742,C0813,Property Conflict,Active,High
+1743,C0814,Illegal Registration,Active,Medium
+1743,C0815,Boundary Dispute,Active,High
+1743,C0816,Civil Dispute,Active,High
+1744,C0817,Land Grabbing,Closed,High
+1744,C0818,Boundary Dispute,Closed,Low
+1745,C0819,Civil Dispute,Active,Medium
+1745,C0820,Illegal Registration,Closed,High
+1748,C0821,Partition Dispute,Active,High
+1748,C0822,Ownership Dispute,Active,Low
+1750,C0823,Encroachment,Active,High
+1750,C0824,Ownership Dispute,Active,High
+1751,C0825,Property Conflict,Active,Low
+1752,C0826,Boundary Dispute,Closed,High
+1752,C0827,Property Conflict,Active,High
+1752,C0828,Illegal Registration,Closed,Medium
+1753,C0829,Encroachment,Active,Medium
+1754,C0830,Civil Dispute,Active,High
+1754,C0831,Property Conflict,Active,Medium
+1754,C0832,Ownership Dispute,Active,High
+1755,C0833,Ownership Dispute,Closed,Low
+1756,C0834,Property Conflict,Closed,Low
+1757,C0835,Illegal Registration,Closed,Medium
+1757,C0836,Inheritance Dispute,Active,Medium
+1758,C0837,Ownership Dispute,Active,Medium
+1758,C0838,Boundary Dispute,Active,Medium
+1758,C0839,Property Conflict,Active,Medium
+1760,C0840,Boundary Dispute,Active,Medium
+1763,C0841,Partition Dispute,Active,Medium
+1764,C0842,Boundary Dispute,Active,High
+1765,C0843,Encroachment,Closed,High
+1765,C0844,Partition Dispute,Closed,High
+1765,C0845,Property Conflict,Active,Medium
+1765,C0846,Encroachment,Closed,High
+1768,C0847,Property Conflict,Active,High
+1768,C0848,Ownership Dispute,Active,High
+1768,C0849,Property Conflict,Closed,High
+1770,C0850,Partition Dispute,Closed,High
+1770,C0851,Inheritance Dispute,Active,High
+1770,C0852,Inheritance Dispute,Active,High
+1771,C0853,Inheritance Dispute,Active,High
+1771,C0854,Partition Dispute,Active,High
+1772,C0855,Illegal Registration,Active,Medium
+1772,C0856,Land Grabbing,Active,High
+1774,C0857,Civil Dispute,Closed,Medium
+1775,C0858,Civil Dispute,Closed,High
+1775,C0859,Boundary Dispute,Closed,High
+1778,C0860,Illegal Registration,Closed,Medium
+1779,C0861,Ownership Dispute,Active,Low
+1780,C0862,Ownership Dispute,Active,High
+1785,C0863,Boundary Dispute,Closed,Low
+1787,C0864,Partition Dispute,Active,High
+1791,C0865,Property Conflict,Active,High
+1791,C0866,Civil Dispute,Active,Medium
+1791,C0867,Civil Dispute,Active,Low
+1792,C0868,Civil Dispute,Active,High
+1793,C0869,Inheritance Dispute,Closed,Low
+1794,C0870,Property Conflict,Closed,Medium
+1794,C0871,Partition Dispute,Active,Medium
+1795,C0872,Partition Dispute,Active,High
+1795,C0873,Encroachment,Active,High
+1795,C0874,Inheritance Dispute,Active,High
+1796,C0875,Partition Dispute,Closed,Low
+1796,C0876,Civil Dispute,Active,Medium
+1798,C0877,Encroachment,Active,Low
+1798,C0878,Illegal Registration,Active,High
+1798,C0879,Boundary Dispute,Active,Medium
+1799,C0880,Ownership Dispute,Closed,High
+1800,C0881,Partition Dispute,Closed,Low
+1800,C0882,Land Grabbing,Closed,Low
+1800,C0883,Encroachment,Active,Medium
+1801,C0884,Ownership Dispute,Active,Low
+1801,C0885,Encroachment,Active,High
+1801,C0886,Partition Dispute,Closed,High
+1803,C0887,Civil Dispute,Active,High
+1803,C0888,Partition Dispute,Active,Medium
+1805,C0889,Land Grabbing,Active,High
+1805,C0890,Ownership Dispute,Active,High
+1805,C0891,Ownership Dispute,Active,High
+1806,C0892,Civil Dispute,Active,Medium
+1807,C0893,Ownership Dispute,Active,High
+1809,C0894,Inheritance Dispute,Closed,Medium
+1809,C0895,Ownership Dispute,Active,High
+1809,C0896,Illegal Registration,Active,Medium
+1810,C0897,Partition Dispute,Active,High
+1811,C0898,Illegal Registration,Active,Medium
+1811,C0899,Property Conflict,Active,Low
+1811,C0900,Ownership Dispute,Closed,Low
+1811,C0901,Encroachment,Active,High
+1812,C0902,Ownership Dispute,Active,Low
+1814,C0903,Partition Dispute,Active,High
+1815,C0904,Illegal Registration,Active,Medium
+1815,C0905,Encroachment,Active,High
+1817,C0906,Partition Dispute,Active,Medium
+1817,C0907,Civil Dispute,Active,Medium
+1818,C0908,Property Conflict,Active,Medium
+1818,C0909,Ownership Dispute,Closed,Medium
+1818,C0910,Encroachment,Closed,High
+1818,C0911,Ownership Dispute,Active,High
+1820,C0912,Partition Dispute,Active,Medium
+1820,C0913,Partition Dispute,Closed,Low
+1820,C0914,Ownership Dispute,Closed,High
+1821,C0915,Property Conflict,Closed,High
+1822,C0916,Civil Dispute,Active,Medium
+1822,C0917,Inheritance Dispute,Active,High
+1822,C0918,Boundary Dispute,Active,High
+1822,C0919,Partition Dispute,Active,High
+1823,C0920,Land Grabbing,Closed,Medium
+1823,C0921,Civil Dispute,Active,High
+1824,C0922,Property Conflict,Closed,Medium
+1825,C0923,Property Conflict,Active,High
+1825,C0924,Civil Dispute,Active,High
+1826,C0925,Property Conflict,Closed,High
+1828,C0926,Inheritance Dispute,Active,High
+1828,C0927,Partition Dispute,Active,Medium
+1828,C0928,Illegal Registration,Closed,Medium
+1830,C0929,Boundary Dispute,Active,Medium
+1830,C0930,Inheritance Dispute,Active,Medium
+1832,C0931,Partition Dispute,Active,High
+1832,C0932,Illegal Registration,Active,High
+1832,C0933,Illegal Registration,Active,High
+1833,C0934,Property Conflict,Active,High
+1836,C0935,Partition Dispute,Closed,Low
+1838,C0936,Partition Dispute,Closed,High
+1838,C0937,Encroachment,Active,Low
+1838,C0938,Boundary Dispute,Active,Medium
+1838,C0939,Illegal Registration,Active,Medium
+1839,C0940,Encroachment,Active,High
+1839,C0941,Land Grabbing,Active,Medium
+1842,C0942,Partition Dispute,Active,Low
+1842,C0943,Land Grabbing,Active,High
+1842,C0944,Inheritance Dispute,Active,Low
+1843,C0945,Encroachment,Active,High
+1845,C0946,Land Grabbing,Active,High
+1845,C0947,Partition Dispute,Active,Medium
+1845,C0948,Boundary Dispute,Closed,High
+1845,C0949,Boundary Dispute,Closed,Medium
+1847,C0950,Illegal Registration,Closed,Medium
+1848,C0951,Civil Dispute,Active,High
+1848,C0952,Encroachment,Closed,High
+1849,C0953,Encroachment,Closed,Low
+1852,C0954,Boundary Dispute,Active,High
+1852,C0955,Ownership Dispute,Active,High
+1853,C0956,Inheritance Dispute,Active,High
+1853,C0957,Civil Dispute,Closed,High
+1854,C0958,Land Grabbing,Active,High
+1854,C0959,Illegal Registration,Closed,High
+1855,C0960,Inheritance Dispute,Closed,Medium
+1857,C0961,Encroachment,Closed,Medium
+1858,C0962,Property Conflict,Closed,Medium
+1859,C0963,Property Conflict,Active,Medium
+1859,C0964,Property Conflict,Active,High
+1859,C0965,Inheritance Dispute,Active,High
+1862,C0966,Encroachment,Closed,Medium
+1864,C0967,Boundary Dispute,Closed,High
+1865,C0968,Illegal Registration,Closed,Medium
+1865,C0969,Property Conflict,Closed,Medium
+1866,C0970,Civil Dispute,Closed,Low
+1869,C0971,Boundary Dispute,Closed,High
+1870,C0972,Civil Dispute,Closed,Low
+1873,C0973,Civil Dispute,Closed,Medium
+1873,C0974,Illegal Registration,Active,High
+1873,C0975,Property Conflict,Active,Medium
+1873,C0976,Land Grabbing,Closed,High
+1877,C0977,Ownership Dispute,Active,High
+1877,C0978,Boundary Dispute,Closed,Medium
+1877,C0979,Boundary Dispute,Active,High
+1878,C0980,Civil Dispute,Closed,Low
+1881,C0981,Illegal Registration,Closed,Medium
+1885,C0982,Encroachment,Closed,Medium
+1889,C0983,Inheritance Dispute,Active,Medium
+1889,C0984,Civil Dispute,Active,Low
+1890,C0985,Civil Dispute,Active,High
+1895,C0986,Illegal Registration,Active,Medium
+1896,C0987,Ownership Dispute,Active,High
+1897,C0988,Encroachment,Active,Medium
+1897,C0989,Partition Dispute,Closed,Low
+1898,C0990,Ownership Dispute,Closed,Medium
+1898,C0991,Ownership Dispute,Closed,High
+1898,C0992,Property Conflict,Active,High
+1898,C0993,Partition Dispute,Active,Low
+1899,C0994,Inheritance Dispute,Active,High
+1900,C0995,Encroachment,Closed,High
+1901,C0996,Boundary Dispute,Closed,High
+1901,C0997,Partition Dispute,Active,Medium
+1901,C0998,Civil Dispute,Closed,High
+1901,C0999,Ownership Dispute,Active,High
+1902,C1000,Illegal Registration,Active,High
+1904,C1001,Boundary Dispute,Closed,High
+1907,C1002,Encroachment,Closed,High
+1907,C1003,Encroachment,Closed,Low
+1908,C1004,Boundary Dispute,Closed,Low
+1908,C1005,Illegal Registration,Closed,High
+1908,C1006,Civil Dispute,Closed,Medium
+1909,C1007,Ownership Dispute,Closed,Low
+1909,C1008,Partition Dispute,Closed,Low
+1909,C1009,Inheritance Dispute,Active,Medium
+1911,C1010,Boundary Dispute,Active,Low
+1911,C1011,Ownership Dispute,Active,High
+1914,C1012,Ownership Dispute,Active,Medium
+1914,C1013,Civil Dispute,Active,Medium
+1922,C1014,Inheritance Dispute,Closed,High
+1922,C1015,Property Conflict,Active,High
+1922,C1016,Encroachment,Active,Medium
+1923,C1017,Ownership Dispute,Active,High
+1923,C1018,Boundary Dispute,Active,Medium
+1923,C1019,Civil Dispute,Closed,High
+1925,C1020,Partition Dispute,Active,Medium
+1926,C1021,Civil Dispute,Active,Medium
+1927,C1022,Civil Dispute,Closed,Low
+1927,C1023,Encroachment,Closed,Low
+1928,C1024,Property Conflict,Active,High
+1930,C1025,Encroachment,Active,High
+1931,C1026,Property Conflict,Closed,Low
+1932,C1027,Encroachment,Closed,High
+1933,C1028,Encroachment,Active,Low
+1934,C1029,Land Grabbing,Closed,Medium
+1935,C1030,Civil Dispute,Active,High
+1939,C1031,Encroachment,Closed,Low
+1940,C1032,Land Grabbing,Active,Medium
+1940,C1033,Property Conflict,Active,Low
+1941,C1034,Inheritance Dispute,Closed,Low
+1942,C1035,Inheritance Dispute,Closed,Low
+1942,C1036,Inheritance Dispute,Closed,Low
+1943,C1037,Inheritance Dispute,Closed,Medium
+1946,C1038,Boundary Dispute,Active,Medium
+1947,C1039,Encroachment,Closed,High
+1947,C1040,Boundary Dispute,Closed,High
+1949,C1041,Inheritance Dispute,Closed,High
+1950,C1042,Boundary Dispute,Closed,Medium
+1951,C1043,Land Grabbing,Active,High
+1951,C1044,Illegal Registration,Closed,High
+1951,C1045,Ownership Dispute,Active,Medium
+1952,C1046,Illegal Registration,Active,High
+1954,C1047,Boundary Dispute,Closed,Low
+1954,C1048,Civil Dispute,Closed,Low
+1957,C1049,Property Conflict,Closed,Medium
+1957,C1050,Illegal Registration,Active,High
+1961,C1051,Illegal Registration,Active,High
+1961,C1052,Inheritance Dispute,Active,High
+1964,C1053,Property Conflict,Closed,High
+1964,C1054,Encroachment,Closed,High
+1964,C1055,Partition Dispute,Closed,Low
+1965,C1056,Land Grabbing,Active,Medium
+1965,C1057,Inheritance Dispute,Active,Medium
+1965,C1058,Encroachment,Active,Medium
+1965,C1059,Encroachment,Active,High
+1967,C1060,Property Conflict,Closed,Low
+1971,C1061,Illegal Registration,Closed,Low
+1973,C1062,Civil Dispute,Closed,Low
+1973,C1063,Boundary Dispute,Closed,Medium
+1973,C1064,Encroachment,Active,High
+1975,C1065,Partition Dispute,Active,High
+1978,C1066,Property Conflict,Active,Low
+1978,C1067,Land Grabbing,Closed,Low
+1980,C1068,Civil Dispute,Closed,Medium
+1981,C1069,Civil Dispute,Closed,Low
+1983,C1070,Illegal Registration,Active,High
+1983,C1071,Partition Dispute,Active,High
+1983,C1072,Property Conflict,Active,High
+1984,C1073,Land Grabbing,Active,High
+1985,C1074,Encroachment,Active,High
+1985,C1075,Boundary Dispute,Closed,Medium
+1985,C1076,Inheritance Dispute,Active,High
+1985,C1077,Inheritance Dispute,Active,High
+1986,C1078,Civil Dispute,Active,Medium
+1986,C1079,Inheritance Dispute,Active,Low
+1988,C1080,Civil Dispute,Closed,Low
+1989,C1081,Illegal Registration,Active,High
+1989,C1082,Boundary Dispute,Closed,High
+1989,C1083,Land Grabbing,Active,High
+1989,C1084,Boundary Dispute,Active,High
+1991,C1085,Boundary Dispute,Active,Medium
+1991,C1086,Inheritance Dispute,Active,High
+1993,C1087,Illegal Registration,Active,Medium
+1994,C1088,Inheritance Dispute,Active,High
+1994,C1089,Ownership Dispute,Closed,High
+1995,C1090,Partition Dispute,Closed,Medium
+1997,C1091,Property Conflict,Active,High
+1997,C1092,Ownership Dispute,Active,Low
+1997,C1093,Boundary Dispute,Active,High
+1998,C1094,Encroachment,Active,Medium
+1998,C1095,Illegal Registration,Closed,High
+1999,C1096,Partition Dispute,Closed,Medium
+1999,C1097,Civil Dispute,Closed,Medium
+2001,C1098,Civil Dispute,Closed,Medium
+2004,C1099,Illegal Registration,Active,Medium
+2004,C1100,Ownership Dispute,Active,Low
+2006,C1101,Partition Dispute,Closed,High
+2007,C1102,Boundary Dispute,Closed,High
+2008,C1103,Encroachment,Active,Low
+2009,C1104,Civil Dispute,Active,Low
+2009,C1105,Encroachment,Closed,High
+2010,C1106,Civil Dispute,Closed,Medium
+2010,C1107,Boundary Dispute,Active,Medium
+2010,C1108,Illegal Registration,Closed,Low
+2011,C1109,Encroachment,Active,Low
+2014,C1110,Civil Dispute,Closed,High
+2014,C1111,Inheritance Dispute,Closed,High
+2020,C1112,Property Conflict,Active,High
+2021,C1113,Ownership Dispute,Active,Medium
+2021,C1114,Inheritance Dispute,Closed,High
+2021,C1115,Illegal Registration,Closed,Medium
+2023,C1116,Property Conflict,Closed,Low
+2027,C1117,Inheritance Dispute,Active,High
+2027,C1118,Partition Dispute,Closed,High
+2029,C1119,Ownership Dispute,Active,High
+2029,C1120,Illegal Registration,Active,High
+2030,C1121,Inheritance Dispute,Active,Low
+2033,C1122,Inheritance Dispute,Closed,Low
+2033,C1123,Civil Dispute,Closed,Medium
+2034,C1124,Property Conflict,Active,High
+2034,C1125,Property Conflict,Active,High
+2034,C1126,Partition Dispute,Active,High
+2035,C1127,Partition Dispute,Active,High
+2035,C1128,Boundary Dispute,Active,Medium
+2038,C1129,Civil Dispute,Active,Medium
+2038,C1130,Illegal Registration,Active,High
+2038,C1131,Boundary Dispute,Closed,High
+2039,C1132,Encroachment,Closed,Medium
+2040,C1133,Partition Dispute,Active,Medium
+2042,C1134,Property Conflict,Closed,High
+2043,C1135,Civil Dispute,Active,High
+2046,C1136,Civil Dispute,Active,Low
+2046,C1137,Inheritance Dispute,Closed,High
+2048,C1138,Ownership Dispute,Active,Medium
+2050,C1139,Ownership Dispute,Closed,Low
+2050,C1140,Encroachment,Active,Medium
+2050,C1141,Ownership Dispute,Closed,High
+2051,C1142,Encroachment,Active,Medium
+2051,C1143,Partition Dispute,Active,High
+2052,C1144,Land Grabbing,Active,Medium
+2054,C1145,Land Grabbing,Active,High
+2057,C1146,Property Conflict,Active,High
+2057,C1147,Civil Dispute,Active,High
+2057,C1148,Property Conflict,Active,High
+2057,C1149,Boundary Dispute,Active,High
+2059,C1150,Illegal Registration,Active,High
+2059,C1151,Illegal Registration,Active,High
+2060,C1152,Boundary Dispute,Closed,Medium
+2060,C1153,Boundary Dispute,Active,High
+2064,C1154,Encroachment,Active,Medium
+2064,C1155,Ownership Dispute,Active,Medium
+2065,C1156,Partition Dispute,Closed,Medium
+2065,C1157,Boundary Dispute,Active,High
+2065,C1158,Land Grabbing,Closed,High
+2066,C1159,Property Conflict,Active,High
+2066,C1160,Inheritance Dispute,Closed,High
+2067,C1161,Ownership Dispute,Active,High
+2067,C1162,Inheritance Dispute,Active,High
+2067,C1163,Partition Dispute,Active,Medium
+2067,C1164,Encroachment,Active,Medium
+2068,C1165,Land Grabbing,Closed,Medium
+2068,C1166,Land Grabbing,Closed,Medium
+2068,C1167,Partition Dispute,Closed,High
+2072,C1168,Encroachment,Closed,Medium
+2072,C1169,Encroachment,Closed,Low
+2073,C1170,Boundary Dispute,Active,Medium
+2076,C1171,Inheritance Dispute,Active,High
+2076,C1172,Encroachment,Active,High
+2076,C1173,Ownership Dispute,Active,High
+2076,C1174,Ownership Dispute,Active,High
+2080,C1175,Civil Dispute,Active,High
+2080,C1176,Partition Dispute,Closed,Medium
+2081,C1177,Partition Dispute,Active,High
+2081,C1178,Inheritance Dispute,Active,Medium
+2081,C1179,Civil Dispute,Closed,High
+2082,C1180,Land Grabbing,Active,Medium
+2082,C1181,Illegal Registration,Closed,High
+2082,C1182,Partition Dispute,Closed,High
+2086,C1183,Civil Dispute,Closed,High
+2086,C1184,Encroachment,Active,Medium
+2087,C1185,Encroachment,Active,Low
+2087,C1186,Illegal Registration,Active,Low
+2087,C1187,Civil Dispute,Active,Medium
+2089,C1188,Property Conflict,Closed,Low
+2092,C1189,Civil Dispute,Closed,Medium
+2093,C1190,Partition Dispute,Active,High
+2093,C1191,Partition Dispute,Active,Medium
+2093,C1192,Land Grabbing,Active,Low
+2094,C1193,Civil Dispute,Active,Low
+2095,C1194,Encroachment,Closed,High
+2095,C1195,Boundary Dispute,Active,Low
+2096,C1196,Boundary Dispute,Active,Low
+2096,C1197,Ownership Dispute,Active,Medium
+2096,C1198,Land Grabbing,Active,Medium
+2097,C1199,Boundary Dispute,Active,High
+2097,C1200,Ownership Dispute,Active,High
+2101,C1201,Inheritance Dispute,Active,Medium
+2103,C1202,Illegal Registration,Closed,High
+2103,C1203,Illegal Registration,Active,Medium
+2104,C1204,Boundary Dispute,Closed,Medium
+2106,C1205,Ownership Dispute,Closed,Low
+2108,C1206,Civil Dispute,Active,High
+2108,C1207,Land Grabbing,Closed,High
+2109,C1208,Illegal Registration,Active,High
+2110,C1209,Property Conflict,Closed,Medium
+2111,C1210,Illegal Registration,Closed,High
+2114,C1211,Land Grabbing,Active,Medium
+2114,C1212,Civil Dispute,Closed,Medium
+2115,C1213,Illegal Registration,Active,High
+2115,C1214,Boundary Dispute,Active,High
+2115,C1215,Encroachment,Active,High
+2117,C1216,Boundary Dispute,Active,Low
+2118,C1217,Illegal Registration,Closed,Medium
+2120,C1218,Land Grabbing,Active,High
+2120,C1219,Inheritance Dispute,Active,Low
+2122,C1220,Encroachment,Closed,High
+2123,C1221,Land Grabbing,Active,High
+2124,C1222,Civil Dispute,Active,High
+2124,C1223,Land Grabbing,Closed,High
+2124,C1224,Boundary Dispute,Active,High
+2125,C1225,Land Grabbing,Active,Medium
+2125,C1226,Encroachment,Closed,Low
+2125,C1227,Property Conflict,Active,High
+2126,C1228,Partition Dispute,Closed,Medium
+2128,C1229,Property Conflict,Closed,Low
+2131,C1230,Ownership Dispute,Closed,Medium
+2131,C1231,Illegal Registration,Closed,Low
+2132,C1232,Civil Dispute,Active,High
+2132,C1233,Boundary Dispute,Active,Medium
+2133,C1234,Illegal Registration,Active,Low
+2134,C1235,Boundary Dispute,Closed,High
+2134,C1236,Property Conflict,Active,High
+2136,C1237,Illegal Registration,Active,High
+2137,C1238,Illegal Registration,Active,High
+2139,C1239,Property Conflict,Active,High
+2141,C1240,Civil Dispute,Closed,Medium
+2144,C1241,Illegal Registration,Closed,High
+2145,C1242,Property Conflict,Active,High
+2145,C1243,Partition Dispute,Active,Medium
+2145,C1244,Encroachment,Active,Medium
+2146,C1245,Land Grabbing,Closed,High
+2147,C1246,Property Conflict,Closed,Medium
+2147,C1247,Ownership Dispute,Active,Medium
+2148,C1248,Partition Dispute,Closed,Medium
+2148,C1249,Civil Dispute,Active,High
+2149,C1250,Encroachment,Active,High
+2149,C1251,Ownership Dispute,Active,High
+2150,C1252,Ownership Dispute,Active,Medium
+2152,C1253,Property Conflict,Active,Medium
+2152,C1254,Illegal Registration,Active,High
+2156,C1255,Ownership Dispute,Closed,Medium
+2157,C1256,Inheritance Dispute,Active,Medium
+2158,C1257,Civil Dispute,Active,High
+2159,C1258,Property Conflict,Closed,Medium
+2159,C1259,Property Conflict,Active,Low
+2161,C1260,Land Grabbing,Active,Medium
+2162,C1261,Property Conflict,Active,Medium
+2162,C1262,Property Conflict,Closed,Medium
+2163,C1263,Inheritance Dispute,Closed,Low
+2164,C1264,Civil Dispute,Closed,Low
+2169,C1265,Civil Dispute,Closed,Medium
+2171,C1266,Illegal Registration,Closed,High
+2171,C1267,Land Grabbing,Active,Medium
+2172,C1268,Encroachment,Active,Medium
+2172,C1269,Encroachment,Active,High
+2176,C1270,Encroachment,Active,High
+2176,C1271,Inheritance Dispute,Active,High
+2180,C1272,Boundary Dispute,Active,Medium
+2180,C1273,Illegal Registration,Active,High
+2180,C1274,Property Conflict,Active,High
+2181,C1275,Boundary Dispute,Closed,High
+2181,C1276,Ownership Dispute,Closed,Medium
+2184,C1277,Land Grabbing,Active,Medium
+2184,C1278,Illegal Registration,Closed,Medium
+2185,C1279,Inheritance Dispute,Active,Low
+2186,C1280,Inheritance Dispute,Closed,High
+2186,C1281,Property Conflict,Active,Medium
+2186,C1282,Property Conflict,Active,High
+2186,C1283,Land Grabbing,Active,High
+2187,C1284,Inheritance Dispute,Closed,Low
+2187,C1285,Illegal Registration,Active,Medium
+2188,C1286,Property Conflict,Active,Medium
+2188,C1287,Encroachment,Closed,Medium
+2188,C1288,Boundary Dispute,Active,Medium
+2189,C1289,Partition Dispute,Closed,Medium
+2191,C1290,Encroachment,Active,High
+2191,C1291,Property Conflict,Closed,Medium
+2194,C1292,Boundary Dispute,Closed,Low
+2194,C1293,Property Conflict,Active,Low
+2195,C1294,Encroachment,Closed,Low
+2196,C1295,Property Conflict,Active,Medium
+2196,C1296,Illegal Registration,Closed,High
+2196,C1297,Land Grabbing,Active,Medium
+2198,C1298,Boundary Dispute,Active,Medium
+2198,C1299,Civil Dispute,Active,High
+2199,C1300,Partition Dispute,Active,High
+2200,C1301,Inheritance Dispute,Closed,Low
+2200,C1302,Encroachment,Closed,Low
+2201,C1303,Property Conflict,Closed,High
+2201,C1304,Illegal Registration,Active,High
+2202,C1305,Property Conflict,Closed,Low
+2202,C1306,Inheritance Dispute,Closed,Low
+2203,C1307,Inheritance Dispute,Closed,Medium
+2203,C1308,Civil Dispute,Active,High
+2204,C1309,Civil Dispute,Active,Low
+2206,C1310,Illegal Registration,Active,Medium
+2206,C1311,Ownership Dispute,Closed,High
+2207,C1312,Land Grabbing,Closed,Medium
+2207,C1313,Land Grabbing,Active,Medium
+2208,C1314,Property Conflict,Closed,High
+2208,C1315,Partition Dispute,Active,Medium
+2209,C1316,Ownership Dispute,Active,High
+2209,C1317,Encroachment,Active,Medium
+2209,C1318,Ownership Dispute,Closed,Medium
+2209,C1319,Land Grabbing,Active,Medium
+2210,C1320,Encroachment,Active,Medium
+2210,C1321,Land Grabbing,Active,High
+2210,C1322,Partition Dispute,Active,High
+2211,C1323,Land Grabbing,Active,Low
+2211,C1324,Illegal Registration,Active,High
+2213,C1325,Land Grabbing,Closed,High
+2214,C1326,Inheritance Dispute,Active,Medium
+2214,C1327,Land Grabbing,Active,Medium
+2215,C1328,Inheritance Dispute,Closed,Medium
+2215,C1329,Partition Dispute,Active,Medium
+2215,C1330,Partition Dispute,Closed,Low
+2217,C1331,Encroachment,Active,Low
+2217,C1332,Land Grabbing,Active,High
+2217,C1333,Property Conflict,Active,Medium
+2218,C1334,Civil Dispute,Active,Medium
+2219,C1335,Inheritance Dispute,Closed,Medium
+2219,C1336,Encroachment,Closed,Medium
+2219,C1337,Property Conflict,Closed,Medium
+2220,C1338,Inheritance Dispute,Active,High
+2220,C1339,Property Conflict,Closed,Medium
+2221,C1340,Boundary Dispute,Active,Low
+2222,C1341,Boundary Dispute,Closed,High
+2223,C1342,Ownership Dispute,Active,High
+2227,C1343,Inheritance Dispute,Active,Low
+2228,C1344,Partition Dispute,Active,High
+2228,C1345,Civil Dispute,Active,High
+2228,C1346,Boundary Dispute,Active,Medium
+2231,C1347,Partition Dispute,Active,Medium
+2234,C1348,Partition Dispute,Closed,Medium
+2234,C1349,Partition Dispute,Closed,High
+2234,C1350,Illegal Registration,Closed,High
+2236,C1351,Inheritance Dispute,Active,High
+2236,C1352,Ownership Dispute,Active,Medium
+2236,C1353,Ownership Dispute,Closed,High
+2237,C1354,Property Conflict,Active,Medium
+2237,C1355,Partition Dispute,Closed,Low
+2239,C1356,Land Grabbing,Closed,Medium
+2239,C1357,Ownership Dispute,Active,Medium
+2241,C1358,Land Grabbing,Active,Medium
+2241,C1359,Boundary Dispute,Active,High
+2241,C1360,Encroachment,Active,High
+2242,C1361,Boundary Dispute,Active,Medium
+2243,C1362,Illegal Registration,Active,High
+2243,C1363,Land Grabbing,Closed,Medium
+2243,C1364,Partition Dispute,Active,High
+2244,C1365,Ownership Dispute,Closed,Medium
+2244,C1366,Ownership Dispute,Active,High
+2245,C1367,Encroachment,Active,Medium
+2245,C1368,Illegal Registration,Active,High
+2245,C1369,Illegal Registration,Closed,High
+2252,C1370,Ownership Dispute,Active,Medium
+2252,C1371,Encroachment,Active,High
+2252,C1372,Inheritance Dispute,Active,High
+2252,C1373,Boundary Dispute,Active,High
+2253,C1374,Property Conflict,Active,High
+2253,C1375,Partition Dispute,Active,High
+2254,C1376,Civil Dispute,Closed,Low
+2254,C1377,Partition Dispute,Closed,Medium
+2254,C1378,Illegal Registration,Active,Low
+2257,C1379,Ownership Dispute,Active,Medium
+2260,C1380,Illegal Registration,Active,Medium
+2260,C1381,Ownership Dispute,Closed,Medium
+2260,C1382,Partition Dispute,Active,High
+2260,C1383,Ownership Dispute,Active,High
+2262,C1384,Property Conflict,Active,High
+2262,C1385,Encroachment,Closed,Medium
+2262,C1386,Partition Dispute,Closed,High
+2262,C1387,Encroachment,Active,High
+2264,C1388,Ownership Dispute,Active,Medium
+2265,C1389,Property Conflict,Closed,High
+2266,C1390,Civil Dispute,Active,Medium
+2266,C1391,Inheritance Dispute,Closed,High
+2267,C1392,Inheritance Dispute,Active,Low
+2268,C1393,Ownership Dispute,Active,Medium
+2268,C1394,Property Conflict,Closed,Medium
+2268,C1395,Property Conflict,Closed,Low
+2269,C1396,Property Conflict,Closed,Medium
+2269,C1397,Boundary Dispute,Active,High
+2269,C1398,Illegal Registration,Closed,Medium
+2270,C1399,Land Grabbing,Active,Medium
+2270,C1400,Encroachment,Active,High
+2270,C1401,Illegal Registration,Active,Medium
+2270,C1402,Ownership Dispute,Closed,High
+2272,C1403,Illegal Registration,Active,Medium
+2273,C1404,Encroachment,Closed,High
+2273,C1405,Boundary Dispute,Active,Medium
+2274,C1406,Land Grabbing,Closed,Medium
+2275,C1407,Property Conflict,Active,High
+2275,C1408,Civil Dispute,Active,Medium
+2276,C1409,Encroachment,Active,Low
+2276,C1410,Boundary Dispute,Closed,Low
+2277,C1411,Boundary Dispute,Active,Low
+2277,C1412,Encroachment,Closed,High
+2279,C1413,Illegal Registration,Closed,High
+2279,C1414,Boundary Dispute,Active,Low
+2280,C1415,Boundary Dispute,Active,High
+2280,C1416,Property Conflict,Closed,High
+2280,C1417,Inheritance Dispute,Active,High
+2281,C1418,Partition Dispute,Closed,High
+2281,C1419,Encroachment,Active,High
+2286,C1420,Civil Dispute,Active,Low
+2288,C1421,Encroachment,Closed,Low
+2289,C1422,Ownership Dispute,Active,High
+2293,C1423,Ownership Dispute,Closed,High
+2293,C1424,Civil Dispute,Active,Medium
+2293,C1425,Civil Dispute,Active,High
+2296,C1426,Boundary Dispute,Closed,High
+2296,C1427,Encroachment,Closed,Medium
+2296,C1428,Illegal Registration,Active,Medium
+2298,C1429,Land Grabbing,Closed,Medium
+2298,C1430,Land Grabbing,Active,Low
+2298,C1431,Illegal Registration,Active,High
+2298,C1432,Ownership Dispute,Active,Low
+2299,C1433,Civil Dispute,Active,High
+2299,C1434,Land Grabbing,Closed,High
+2300,C1435,Inheritance Dispute,Active,Medium
+2300,C1436,Encroachment,Active,High
+2300,C1437,Property Conflict,Closed,High
+2303,C1438,Land Grabbing,Closed,High
+2303,C1439,Civil Dispute,Closed,Medium
+2303,C1440,Ownership Dispute,Active,High
+2303,C1441,Encroachment,Active,Medium
+2304,C1442,Partition Dispute,Closed,High
+2306,C1443,Land Grabbing,Active,Medium
+2306,C1444,Property Conflict,Closed,High
+2307,C1445,Property Conflict,Closed,Medium
+2310,C1446,Partition Dispute,Active,Low
+2311,C1447,Ownership Dispute,Active,High
+2311,C1448,Illegal Registration,Closed,High
+2311,C1449,Civil Dispute,Active,High
+2312,C1450,Boundary Dispute,Closed,Medium
+2312,C1451,Civil Dispute,Closed,High
+2312,C1452,Illegal Registration,Closed,High
+2312,C1453,Partition Dispute,Active,High
+2313,C1454,Illegal Registration,Active,Low
+2313,C1455,Ownership Dispute,Active,High
+2313,C1456,Ownership Dispute,Active,High
+2315,C1457,Land Grabbing,Active,Low
+2316,C1458,Inheritance Dispute,Closed,High
+2316,C1459,Encroachment,Active,High
+2317,C1460,Illegal Registration,Active,Medium
+2317,C1461,Land Grabbing,Active,Low
+2317,C1462,Property Conflict,Active,Low
+2317,C1463,Land Grabbing,Active,Medium
+2318,C1464,Property Conflict,Active,Medium
+2319,C1465,Inheritance Dispute,Closed,High
+2319,C1466,Boundary Dispute,Active,Low
+2320,C1467,Inheritance Dispute,Active,Medium
+2321,C1468,Inheritance Dispute,Active,Low
+2323,C1469,Inheritance Dispute,Active,Medium
+2325,C1470,Boundary Dispute,Active,Medium
+2325,C1471,Land Grabbing,Closed,Medium
+2327,C1472,Civil Dispute,Active,High
+2327,C1473,Ownership Dispute,Closed,Low
+2328,C1474,Partition Dispute,Active,Medium
+2329,C1475,Civil Dispute,Active,Low
+2329,C1476,Ownership Dispute,Active,Medium
+2329,C1477,Property Conflict,Active,Medium
+2331,C1478,Boundary Dispute,Active,Low
+2335,C1479,Boundary Dispute,Active,Medium
+2336,C1480,Property Conflict,Active,Low
+2336,C1481,Land Grabbing,Closed,Medium
+2337,C1482,Encroachment,Active,High
+2340,C1483,Partition Dispute,Active,Medium
+2340,C1484,Property Conflict,Active,High
+2340,C1485,Land Grabbing,Active,Medium
+2342,C1486,Ownership Dispute,Closed,High
+2342,C1487,Ownership Dispute,Closed,High
+2342,C1488,Land Grabbing,Active,Medium
+2343,C1489,Ownership Dispute,Closed,Low
+2343,C1490,Encroachment,Active,High
+2344,C1491,Illegal Registration,Closed,Medium
+2346,C1492,Ownership Dispute,Closed,High
+2346,C1493,Encroachment,Closed,Medium
+2346,C1494,Encroachment,Active,Medium
+2348,C1495,Partition Dispute,Closed,High
+2348,C1496,Ownership Dispute,Active,High
+2349,C1497,Inheritance Dispute,Closed,Medium
+2349,C1498,Inheritance Dispute,Active,High
+2350,C1499,Property Conflict,Closed,High
+2353,C1500,Boundary Dispute,Closed,High
+2354,C1501,Illegal Registration,Active,Low
+2354,C1502,Civil Dispute,Closed,Medium
+2354,C1503,Partition Dispute,Active,Medium
+2355,C1504,Illegal Registration,Active,Low
+2355,C1505,Land Grabbing,Active,High
+2355,C1506,Property Conflict,Active,Low
+2357,C1507,Ownership Dispute,Active,Medium
+2358,C1508,Boundary Dispute,Active,High
+2358,C1509,Encroachment,Active,Medium
+2358,C1510,Ownership Dispute,Active,Low
+2359,C1511,Inheritance Dispute,Active,Medium
+2360,C1512,Land Grabbing,Closed,Medium
+2360,C1513,Encroachment,Closed,Low
+2361,C1514,Boundary Dispute,Active,Medium
+2362,C1515,Property Conflict,Active,Low
+2363,C1516,Land Grabbing,Active,Medium
+2363,C1517,Partition Dispute,Closed,High
+2365,C1518,Land Grabbing,Closed,Low
+2366,C1519,Inheritance Dispute,Active,Medium
+2367,C1520,Inheritance Dispute,Active,Medium
+2367,C1521,Property Conflict,Active,Medium
+2369,C1522,Illegal Registration,Active,Medium
+2369,C1523,Encroachment,Closed,High
+2370,C1524,Property Conflict,Active,Low
+2371,C1525,Ownership Dispute,Closed,Low
+2372,C1526,Boundary Dispute,Closed,High
+2375,C1527,Partition Dispute,Active,High
+2375,C1528,Boundary Dispute,Active,Medium
+2375,C1529,Boundary Dispute,Active,High
+2378,C1530,Partition Dispute,Closed,Medium
+2378,C1531,Boundary Dispute,Closed,Low
+2380,C1532,Illegal Registration,Closed,Medium
+2381,C1533,Ownership Dispute,Closed,Low
+2382,C1534,Boundary Dispute,Active,Low
+2382,C1535,Land Grabbing,Active,High
+2382,C1536,Boundary Dispute,Active,Medium
+2384,C1537,Inheritance Dispute,Active,Low
+2384,C1538,Property Conflict,Active,High
+2385,C1539,Inheritance Dispute,Closed,Medium
+2385,C1540,Ownership Dispute,Closed,High
+2385,C1541,Partition Dispute,Closed,High
+2388,C1542,Inheritance Dispute,Active,Low
+2389,C1543,Land Grabbing,Closed,High
+2389,C1544,Ownership Dispute,Active,High
+2390,C1545,Partition Dispute,Closed,Medium
+2390,C1546,Land Grabbing,Active,Medium
+2391,C1547,Inheritance Dispute,Active,Medium
+2391,C1548,Boundary Dispute,Closed,High
+2392,C1549,Land Grabbing,Closed,Low
+2393,C1550,Civil Dispute,Closed,High
+2393,C1551,Encroachment,Closed,High
+2393,C1552,Property Conflict,Active,Medium
+2393,C1553,Land Grabbing,Active,High
+2394,C1554,Land Grabbing,Active,Medium
+2394,C1555,Partition Dispute,Closed,High
+2395,C1556,Illegal Registration,Active,High
+2395,C1557,Illegal Registration,Closed,Low
+2396,C1558,Encroachment,Active,Medium
+2400,C1559,Ownership Dispute,Active,High
+2400,C1560,Property Conflict,Active,High
+2400,C1561,Inheritance Dispute,Active,Medium
+2402,C1562,Encroachment,Active,High
+2402,C1563,Inheritance Dispute,Active,High
+2402,C1564,Ownership Dispute,Active,High
+2402,C1565,Encroachment,Active,Low
+2403,C1566,Partition Dispute,Closed,High
+2403,C1567,Encroachment,Active,High
+2403,C1568,Land Grabbing,Active,Medium
+2404,C1569,Land Grabbing,Closed,Low
+2405,C1570,Civil Dispute,Closed,Medium
+2406,C1571,Property Conflict,Closed,Medium
+2406,C1572,Ownership Dispute,Closed,High
+2406,C1573,Inheritance Dispute,Active,Medium
+2406,C1574,Boundary Dispute,Active,High
+2407,C1575,Partition Dispute,Closed,Low
+2408,C1576,Partition Dispute,Active,Medium
+2408,C1577,Property Conflict,Closed,Medium
+2412,C1578,Encroachment,Active,Medium
+2412,C1579,Partition Dispute,Active,Low
+2412,C1580,Property Conflict,Closed,Low
+2413,C1581,Inheritance Dispute,Active,Medium
+2413,C1582,Inheritance Dispute,Active,Medium
+2413,C1583,Boundary Dispute,Active,High
+2413,C1584,Boundary Dispute,Active,High
+2414,C1585,Illegal Registration,Active,High
+2414,C1586,Property Conflict,Active,High
+2415,C1587,Partition Dispute,Active,Medium
+2416,C1588,Civil Dispute,Closed,Low
+2417,C1589,Ownership Dispute,Active,Low
+2417,C1590,Inheritance Dispute,Closed,Medium
+2422,C1591,Inheritance Dispute,Closed,Medium
+2424,C1592,Inheritance Dispute,Closed,Low
+2425,C1593,Civil Dispute,Closed,Low
+2426,C1594,Boundary Dispute,Active,Low
+2426,C1595,Boundary Dispute,Closed,High
+2428,C1596,Illegal Registration,Closed,High
+2431,C1597,Encroachment,Active,High
+2431,C1598,Boundary Dispute,Closed,Low
+2431,C1599,Civil Dispute,Active,Medium
+2431,C1600,Ownership Dispute,Active,High
+2432,C1601,Ownership Dispute,Closed,Low
+2432,C1602,Ownership Dispute,Active,Low
+2435,C1603,Boundary Dispute,Closed,Low
+2436,C1604,Illegal Registration,Closed,Low
+2438,C1605,Property Conflict,Active,Low
+2441,C1606,Encroachment,Closed,Medium
+2443,C1607,Illegal Registration,Closed,Medium
+2446,C1608,Illegal Registration,Active,Low
+2446,C1609,Property Conflict,Closed,Low
+2447,C1610,Civil Dispute,Active,High
+2447,C1611,Boundary Dispute,Active,High
+2448,C1612,Property Conflict,Active,High
+2448,C1613,Partition Dispute,Active,Medium
+2449,C1614,Inheritance Dispute,Active,Medium
+2449,C1615,Boundary Dispute,Closed,High
+2450,C1616,Land Grabbing,Active,High
+2452,C1617,Boundary Dispute,Closed,Medium
+2452,C1618,Illegal Registration,Closed,High
+2454,C1619,Boundary Dispute,Active,High
+2455,C1620,Partition Dispute,Active,High
+2458,C1621,Encroachment,Closed,High
+2458,C1622,Illegal Registration,Active,Medium
+2459,C1623,Encroachment,Active,Medium
+2459,C1624,Property Conflict,Active,High
+2459,C1625,Civil Dispute,Active,High
+2460,C1626,Property Conflict,Closed,Medium
+2460,C1627,Civil Dispute,Closed,Medium
