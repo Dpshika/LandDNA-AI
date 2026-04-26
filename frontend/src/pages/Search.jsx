@@ -4,6 +4,7 @@ import RiskMeter from '../components/RiskMeter'
 import DNAReport from '../components/DNAReport'
 import FraudAlert from '../components/FraudAlert'
 import MapView from '../components/MapView'
+import ReportDownload from '../components/ReportDownload'
 
 export default function Search() {
   const [village, setVillage] = useState('')
@@ -29,7 +30,6 @@ export default function Search() {
       setResult(res.data)
       setActiveTab('overview')
 
-      // Save to history if logged in
       if (user) {
         await saveHistory({
           user_email: user.email,
@@ -45,12 +45,13 @@ export default function Search() {
     }
   }
 
-  const tabs = ['overview', 'records', 'fraud', 'map']
+  const tabs = ['overview', 'records', 'fraud', 'map', 'report']
   const tabLabels = {
     overview: '📊 Overview',
     records: '📜 Legal Records',
     fraud: '🚨 Fraud & Anomaly',
-    map: '🗺️ Map View'
+    map: '🗺️ Map View',
+    report: '📄 Report'
   }
 
   const inputStyle = {
@@ -300,6 +301,10 @@ export default function Search() {
 
             {activeTab === 'map' && (
               <MapView data={result} />
+            )}
+
+            {activeTab === 'report' && (
+              <ReportDownload data={result} />
             )}
           </div>
         </div>

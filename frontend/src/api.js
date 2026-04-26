@@ -1,10 +1,9 @@
 import axios from 'axios'
 
 const API = axios.create({
-  baseURL: 'http://127.0.0.1:8000'
+  baseURL: import.meta.env.VITE_API_URL || 'http://127.0.0.1:8000'
 })
 
-// Attach token to every request if logged in
 API.interceptors.request.use((config) => {
   const token = localStorage.getItem('token')
   if (token) {
@@ -33,5 +32,12 @@ export const saveHistory = (data) =>
 
 export const getHistory = (email) =>
   API.get('/history/user', { params: { email } })
+
+// PDF report download — returns blob
+export const downloadReport = (village, survey_no) =>
+  API.get('/land/report', {
+    params: { village, survey_no },
+    responseType: 'blob'
+  })
 
 export default API
